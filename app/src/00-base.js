@@ -48,8 +48,8 @@
   var CINEMETA = 'https://v3-cinemeta.strem.io';
   var ANIME = 'https://anime-kitsu.strem.fun'; // catálogo de anime (Kitsu, acepta IDs de AniDB/MAL/AniList)
   var SUBS_ADDON = 'https://opensubtitles-v3.strem.io';
-  // el certificado con el que se firma la app (y la Tizen Developers CA) caduca ese día: actualizar al volver a firmarla
-  var CERT_EXPIRES = new Date(2027, 0, 1);
+  // el certificado con el que se firma la app (y la Tizen Developers CA reemitida en certificate-generator 0.1.6) caduca ese día: actualizar al volver a firmarla
+  var CERT_EXPIRES = new Date(2041, 11, 7);
   var PROBE_ID = 'tt0111161'; // Cadena perpetua: siempre tiene fuentes, sirve para probar la clave
 
   var K = {
